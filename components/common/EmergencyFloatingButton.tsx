@@ -16,7 +16,7 @@ const EmergencyFloatingButton = ({ className = '' }: EmergencyFloatingButtonProp
       label: 'Appeler',
       labelAr: 'اتصل',
       icon: 'PhoneIcon',
-      href: 'tel:+21694273313',
+      href: 'tel:+21620405925',
       color: 'bg-error hover:bg-error/90',
     },
     {
@@ -24,7 +24,7 @@ const EmergencyFloatingButton = ({ className = '' }: EmergencyFloatingButtonProp
       label: 'WhatsApp',
       labelAr: 'واتساب',
       icon: 'ChatBubbleLeftRightIcon',
-      href: 'https://wa.me/21694273313?text=Urgence%20vétérinaire',
+      href: 'https://wa.me/21620405925?text=Urgence%20vétérinaire',
       color: 'bg-whatsapp hover:bg-whatsapp/90',
     },
     {
@@ -32,7 +32,7 @@ const EmergencyFloatingButton = ({ className = '' }: EmergencyFloatingButtonProp
       label: 'Directions',
       labelAr: 'الاتجاهات',
       icon: 'MapPinIcon',
-      href: 'https://www.google.com/maps/place/ANIMAUX+D\'ABORD+Cabinet+V%C3%A9t%C3%A9rinaire+Manouba+%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9+%D8%A8%D9%85%D9%86%D9%88%D8%A8%D8%A9%E2%80%AD/@36.8054382,10.1031233,17z/data=!3m1!4b1!4m6!3m5!1s0x12fd330007604f6b:0xe07d665a602886a8!8m2!3d36.8054382!4d10.1056982!16s%2Fg%2F11m75dxc9s?entry=ttu&g_ep=EgoyMDI2MDEwNC4wIKXMDSoASAFQAw%3D%3D',
+    href:'https://www.google.com/maps/place/Cabinet+v%C3%A9t%C3%A9rinaire+Dr.Maroua+Oueslati/@36.8054328,10.0876735,14z/data=!4m10!1m2!2m1!1zdsOpdMOpcmluYWlyZQ!3m6!1s0x12fd331073655353:0x19b71f96bdcb33f6!8m2!3d36.8053171!4d10.1274199!15sCg12w6l0w6lyaW5haXJlkgEMdmV0ZXJpbmFyaWFu4AEA!16s%2Fg%2F11s9j_stf4?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoASAFQAw%3D%3D',
       color: 'bg-primary hover:bg-primary/90',
     },
   ];
@@ -48,7 +48,7 @@ const EmergencyFloatingButton = ({ className = '' }: EmergencyFloatingButtonProp
               href={contact.href}
               target={contact.type === 'location' || contact.type === 'whatsapp' ? '_blank' : undefined}
               rel={contact.type === 'location' || contact.type === 'whatsapp' ? 'noopener noreferrer' : undefined}
-              className={`flex items-center space-x-3 px-4 py-3 ${contact.color} text-white rounded-button shadow-interactive transition-all hover:scale-105`}
+              className={`flex items-center gap-3 px-4 py-3 ${contact.color} text-white rounded-button shadow-interactive transition-all hover:scale-105`}
             >
               <Icon name={contact.icon as any} size={20} />
               <span className="font-heading font-semibold text-sm whitespace-nowrap">

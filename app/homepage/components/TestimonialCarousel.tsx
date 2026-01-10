@@ -33,69 +33,52 @@ const TestimonialCarousel = ({ currentLanguage }: TestimonialCarouselProps) => {
   const testimonials: Testimonial[] = [
   {
     id: 1,
-    name: 'Souad Mellti',
-    petName: 'Max',
-    petType: 'rottweiler',
+    name: 'Najla Bouzidi',
+    petName: '',
+    petType: '',
     rating: 5,
-    textFr: 'I thank Doctor Asma for her magnificent effort to save my rottweiler poppy,  she brought her back to life after I lost hope ,I would never regret choosing to call her clinic at a time when no other docter picked up the phone and now my poppy is healthy and happy because of her sincere effort 🧡.',
-    textAr: 'أنقذت د. أسماء حياة ماكس خلال حالة طوارئ ليلية. احترافيتها ورحمتها استثنائية. أوصي بشدة بهذه العيادة لجميع أصحاب الحيوانات في منوبة.',
-    image: "https://images.unsplash.com/photo-1731153227312-e5d227ab4f77",
-    imageAlt: 'Happy golden retriever dog with tongue out sitting in green grass on sunny day',
-    service: 'Urgence',
-    date: '2026-01-02'
+    textFr:
+      "Dr Maroua est très compétente 🩺, elle adore les animaux 🐾 et elle est extrêmement aimable 😊. Elle sait vraiment quoi faire et inspire une grande confiance ⭐.",
+    textAr:
+      "الدكتورة مروة كفؤة جداً 🩺، تحب الحيوانات 🐾 وودودة للغاية 😊. تعرف تماماً ما يجب فعله وتبعث على الثقة ⭐.",
+    image: "https://images.unsplash.com/photo-1558944351-cd5c6c6b7caa",
+    imageAlt: 'Happy dog looking at veterinarian with trust',
+    service: 'Consultation',
+    date: '2025-09-01'
   },
   {
     id: 2,
-    name: 'Nadia Ktari',
-    petName: 'Luna',
-    petType: 'Chat Persan',
+    name: 'Hammemi Saphee',
+    petName: '',
+    petType: '',
     rating: 5,
-    textFr: 'Dr. Asma Gnaoui est une vétérinaire exceptionnelle! Elle est passionnée par son métier et le fait avec beaucoup de professionnalisme… J’ai essayé plusieurs vétérinaire avant elle pour mon chien, mais maintenant je ne la changerai plus. Merci docteur et bravo pour votre gentillesse et vos compétences. Je vous souhaite une bonne continuation 🥰😘💐',
-    textAr: 'تلقت لونا رعاية استثنائية لعمليتها الجراحية. الفريق متفانٍ جداً والمرافق نظيفة للغاية. كانت التفسيرات واضحة ومطمئنة.',
-    image: "https://images.unsplash.com/photo-1531227855995-f4707a6eb38e",
-    imageAlt: 'Beautiful white Persian cat with blue eyes lying on soft blanket looking at camera',
-    service: 'Chirurgie',
-    date: '2025-12-28'
+    textFr:
+      "Une vétérinaire très gentille 💖 et extrêmement professionnelle 🩺. Je la recommande vivement 👍. Une vraie vétérinaire humaine, modeste et attentionnée 🐶🐱.",
+    textAr:
+      "طبيبة بيطرية لطيفة جداً 💖 ومحترفة للغاية 🩺. أنصح بها بشدة 👍، إنسانة متواضعة وتهتم بالحيوانات بصدق 🐶🐱.",
+    image: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b",
+    imageAlt: 'Veterinarian gently caring for a small dog',
+    service: 'Soins Vétérinaires',
+    date: '2024-01-01'
   },
   {
     id: 3,
-    name: 'Abed Chahbi',
-    petName: 'Rocky',
-    petType: 'Berger Allemand',
+    name: 'Dejj',
+    petName: '',
+    petType: '',
     rating: 5,
-    textFr: 'J’ai emmené mon chien dans cette clinique vétérinaire et j’ai été très impressionné par la qualité des soins et le professionnalisme de la vétérinaire. Elle est non seulement compétente, mais aussi très humaine et attentionnée, même avec les chiens errants. On sent qu’elle aime vraiment les animaux et qu’elle fait son travail avec passion et cœur. C’est rare de trouver des personnes aussi engagées. Je recommande vivement cette clinique !',
-    textAr: 'خدمة التطعيم ممتازة. تأخذ د. أسماء الوقت لشرح كل خطوة ويشعر روكي دائماً بالأمان. المتابعة بعد التطعيم رائعة.',
-    image: "https://images.unsplash.com/photo-1494870363241-b5225be3dada",
-    imageAlt: 'Alert German Shepherd dog sitting outdoors with attentive expression and pointed ears',
-    service: 'Vaccination',
-    date: '2025-12-20'
-  },
-  {
-    id: 4,
-    name: 'Eyat Allah',
-    petName: 'Mimi',
-    petType: 'Chat Siamois',
-    rating: 5,
-    textFr: 'Un grand merci pour Dr Asma pour le professionnalisme et la gentillesse Chaque visite a été marquée par une écoute attentive et des conseils précieux Nous avons beaucoup de chance de vous avoir comme vétérinaire ❤',
-    textAr: 'الاستشارات دائماً شاملة ومهنية. شخصت د. أسماء مشكلة ميمي بسرعة وكان العلاج فعالاً جداً. شكراً جزيلاً!',
-    image: "https://images.unsplash.com/photo-1568152950566-c1bf43f4ab28",
-    imageAlt: 'Elegant Siamese cat with blue eyes and cream colored fur sitting gracefully on white surface',
+    textFr:
+      "Très sympathique 😊 et compétente 🩺. Je recommande vivement ⭐🐾 !",
+    textAr:
+      "طبيبة ودودة 😊 وكفؤة جداً 🩺. أنصح بها ⭐🐾!",
+    image: "https://images.unsplash.com/photo-1518717758536-85ae29035b6d",
+    imageAlt: 'Veterinarian smiling while examining a dog in clinic',
     service: 'Consultation',
-    date: '2025-12-15'
-  },
-  {
-    id: 5,
-    name: 'Houda Ben Dhiaf',
-    petName: 'Bella',
-    petType: 'Labrador',
-    rating: 5,
-    textFr: 'Un grand merci 🥰  Animaux d\'abord  cabinet vétérinaire  (Manouba ). Dr Asma  professionnelle💯, accueil chaleureux💫 et beaucoup de soin pour les animaux👌. Je suis très satisfaite du service et je recommande vivement cette clinique. Bravo et bonne continuation …',
-    textAr: 'خدمة العناية رائعة! تخرج بيلا دائماً جميلة ومسترخية. الفريق لطيف وصبور مع الحيوانات. قيمة ممتازة مقابل المال.',
-    image: "https://images.unsplash.com/photo-1559045585-4fad8bcbb115",
-    imageAlt: 'Friendly yellow Labrador retriever with happy expression sitting in outdoor garden setting',
-    service: 'Toilettage',
-    date: '2025-12-10'
-  }];
+    date: '2025-01-01'
+  }
+];
+
+
 
 
   const nextSlide = () => {
@@ -148,25 +131,10 @@ const TestimonialCarousel = ({ currentLanguage }: TestimonialCarouselProps) => {
 
         {/* Carousel */}
         <div className="relative max-w-5xl mx-auto">
-          <div className="bg-background rounded-card shadow-card overflow-hidden">
-            <div className="grid lg:grid-cols-2 gap-8 p-8 lg:p-12">
+          <div className="bg-card rounded-card shadow-card overflow-hidden">
+            <div className="grid lg:grid-cols-1 gap-8 p-8 lg:p-12">
               {/* Image Column */}
-              <div className="relative">
-                <div className="relative rounded-card overflow-hidden h-80 lg:h-full">
-                  <AppImage
-                    src={currentTestimonial.image}
-                    alt={currentTestimonial.imageAlt}
-                    className="w-full h-full object-cover" />
-
-                  <div className="absolute top-4 left-4 px-4 py-2 bg-white/95 backdrop-blur-sm rounded-button shadow-card">
-                    <div className="flex items-center space-x-1">
-                      {[...Array(currentTestimonial.rating)].map((_, i) =>
-                      <Icon key={i} name="StarIcon" size={16} className="text-gold" variant="solid" />
-                      )}
-                    </div>
-                  </div>
-                </div>
-              </div>
+             
 
               {/* Content Column */}
               <div className="flex flex-col justify-center space-y-6">

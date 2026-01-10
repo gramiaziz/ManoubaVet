@@ -7,6 +7,7 @@ import LocationInfoCard from './LocationInfoCard';
 import EmergencyContactSection from './EmergencyContactSection';
 import ContactFormSection from './ContactFormSection';
 import GoogleMapSection from './GoogleMapSection';
+import { useLanguage } from '@/context/LanguageContext';
 
 interface ContactMethod {
   icon: string;
@@ -22,14 +23,11 @@ interface ContactMethod {
 
 export default function ContactInteractive() {
   const [isHydrated, setIsHydrated] = useState(false);
-  const [currentLanguage, setCurrentLanguage] = useState<'fr' | 'ar'>('fr');
+ /* const [currentLanguage, setCurrentLanguage] = useState<'fr' | 'ar'>('fr');*/
+  const { currentLanguage } = useLanguage();
 
-  useEffect(() => {
+ useEffect(() => {
     setIsHydrated(true);
-    const savedLanguage = localStorage.getItem('preferredLanguage') as 'fr' | 'ar' | null;
-    if (savedLanguage) {
-      setCurrentLanguage(savedLanguage);
-    }
   }, []);
 
   if (!isHydrated) {
@@ -58,7 +56,7 @@ export default function ContactInteractive() {
       descriptionAr: "اتصل بنا لحجز موعد أو لأي استفسار",
       action: "Appeler maintenant",
       actionAr: "اتصل الآن",
-      href: "tel:+21612345678",
+      href: "tel:+21620405925",
       color: "bg-primary"
     },
     {
@@ -80,35 +78,14 @@ export default function ContactInteractive() {
       descriptionAr: "اتصل بنا عبر واتساب للحصول على رد سريع",
       action: "Ouvrir WhatsApp",
       actionAr: "فتح واتساب",
-      href: "https://wa.me/21612345678",
+      href: "https://wa.me/21620405925",
       color: "bg-whatsapp"
     }
   ];
 
   return (
     <div className="space-y-16">
-      {/* Contact Methods Grid */}
-      <section>
-        <div className="text-center mb-12">
-          <h2 className="font-heading font-bold text-3xl md:text-4xl text-foreground mb-4">
-            {currentLanguage === 'fr' ? 'Contactez-Nous' : 'اتصل بنا'}
-          </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
-            {currentLanguage === 'fr' ?'Plusieurs moyens de nous joindre pour répondre à tous vos besoins' :'طرق متعددة للتواصل معنا لتلبية جميع احتياجاتك'}
-          </p>
-        </div>
-
-        <div className="grid md:grid-cols-3 gap-6">
-          {contactMethods.map((method, index) => (
-            <ContactMethodCard
-              key={index}
-              {...method}
-              currentLanguage={currentLanguage}
-            />
-          ))}
-        </div>
-      </section>
-
+   
       {/* Emergency Contact Section */}
       <section>
         <EmergencyContactSection currentLanguage={currentLanguage} />
@@ -116,13 +93,14 @@ export default function ContactInteractive() {
 
       {/* Contact Form and Info Grid */}
       <section className="grid lg:grid-cols-3 gap-8">
-        <div className="lg:col-span-2">
-          <ContactFormSection currentLanguage={currentLanguage} />
-        </div>
-        <div className="space-y-6">
+         <div className="space-y-6">
           <ClinicHoursCard currentLanguage={currentLanguage} />
           <LocationInfoCard currentLanguage={currentLanguage} />
         </div>
+        <div className="lg:col-span-2">
+          <ContactFormSection currentLanguage={currentLanguage} />
+        </div>
+       
       </section>
 
       {/* Google Map Section */}

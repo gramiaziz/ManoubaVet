@@ -134,7 +134,7 @@ if (!json.ok) throw new Error(json.error || "Failed");
 
   return (
     <div className="bg-card rounded-card p-8 shadow-card">
-      <div className="flex items-center space-x-3 mb-6">
+      <div className="flex items-center gap-3 mb-6">
         <div className="w-12 h-12 bg-accent rounded-button flex items-center justify-center">
           <Icon name="CalendarIcon" size={24} className="text-white" />
         </div>
@@ -149,7 +149,7 @@ if (!json.ok) throw new Error(json.error || "Failed");
       </div>
 
       {submitStatus === 'success' && (
-        <div className="mb-6 p-4 bg-success/10 border border-success/20 rounded-button flex items-start space-x-3">
+        <div className="mb-6 p-4 bg-success/10 border border-success/20 rounded-button flex items-start gap-3">
           <Icon name="CheckCircleIcon" size={24} className="text-success flex-shrink-0" variant="solid" />
           <div>
             <p className="font-semibold text-success mb-1">
@@ -305,7 +305,7 @@ if (!json.ok) throw new Error(json.error || "Failed");
           />
         </div>
 
-        <div className="flex items-start space-x-3 p-4 bg-muted rounded-button">
+        <div className="flex items-start gap-3 p-4 bg-muted rounded-button">
           <Icon name="InformationCircleIcon" size={20} className="text-primary flex-shrink-0 mt-0.5" />
           <p className="text-sm text-muted-foreground">
             {currentLanguage === 'fr' ?'Votre demande sera traitée dans les 24 heures. Pour les urgences, veuillez nous contacter directement par téléphone.' :'سيتم معالجة طلبك خلال 24 ساعة. للطوارئ، يرجى الاتصال بنا مباشرة عبر الهاتف.'}

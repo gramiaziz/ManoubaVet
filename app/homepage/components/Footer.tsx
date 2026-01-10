@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import Icon from '@/components/ui/AppIcon';
+import AppImage from '@/components/ui/AppImage';
+import { FaFacebookF, FaInstagram, FaWhatsapp } from "react-icons/fa";
 
 interface FooterProps {
   currentLanguage: 'fr' | 'ar';
@@ -36,40 +38,31 @@ const Footer = ({ currentLanguage }: FooterProps) => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand Column */}
           <div className="space-y-6">
-            <div className="flex items-center space-x-3">
+            <div className="flex items-center gap-3">
               <div className="relative w-12 h-12">
-                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-                  <defs>
-                    <linearGradient id="footerLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#FF6B35" />
-                      <stop offset="50%" stopColor="#F7931E" />
-                      <stop offset="100%" stopColor="#FF69B4" />
-                    </linearGradient>
-                  </defs>
-                  <circle cx="24" cy="24" r="22" fill="url(#footerLogoGradient)" opacity="0.2" />
-                  <path d="M24 8C15.163 8 8 15.163 8 24C8 32.837 15.163 40 24 40C32.837 40 40 32.837 40 24C40 15.163 32.837 8 24 8ZM24 12C30.627 12 36 17.373 36 24C36 30.627 30.627 36 24 36C17.373 36 12 30.627 12 24C12 17.373 17.373 12 24 12Z" fill="url(#footerLogoGradient)" />
-                  <path d="M18 22C19.105 22 20 21.105 20 20C20 18.895 19.105 18 18 18C16.895 18 16 18.895 16 20C16 21.105 16.895 22 18 22Z" fill="url(#footerLogoGradient)" />
-                  <path d="M30 22C31.105 22 32 21.105 32 20C32 18.895 31.105 18 30 18C28.895 18 28 18.895 28 20C28 21.105 28.895 22 30 22Z" fill="url(#footerLogoGradient)" />
-                  <path d="M24 32C27.314 32 30 29.314 30 26H18C18 29.314 20.686 32 24 32Z" fill="url(#footerLogoGradient)" />
-                </svg>
+                <AppImage
+                src="/images/logo.png"
+                alt="logovet"
+                className="w-full h-[50px] lg:h-[60px] object-cover"
+              />
               </div>
               <div className="flex flex-col">
                 <span className="font-heading font-bold text-lg leading-tight">
-                  ANIMAUX D&apos;ABORD
+                  Dr.Maroua Oueslati
                 </span>
                 <span className="text-xs opacity-80">
-                  {currentLanguage === 'fr' ? 'Clinique Vétérinaire' : 'عيادة بيطرية'}
+                  {currentLanguage === 'fr' ? 'Cabinet Vétérinaire' : 'عيادة بيطرية'}
                 </span>
               </div>
             </div>
             <p className="text-sm opacity-80 leading-relaxed">
-              {currentLanguage === 'fr' ?'Votre partenaire de confiance pour la santé et le bien-être de vos animaux à Manouba.' :'شريكك الموثوق لصحة ورفاهية حيواناتك في منوبة.'}
+              {currentLanguage === 'fr' ?'Votre partenaire de confiance pour la santé et le bien-être de vos animaux à bardo.' :'شريكك الموثوق لصحة ورفاهية حيواناتك في باردو.'}
             </p>
             <div className="flex items-center space-x-1">
               {[1, 2, 3, 4, 5].map((star) => (
                 <Icon key={star} name="StarIcon" size={16} className="text-gold" variant="solid" />
               ))}
-              <span className="text-sm font-semibold ml-2">5.0 (122 {currentLanguage === 'fr' ? 'avis' : 'تقييم'})</span>
+              <span className="text-sm font-semibold ml-2">4.9 (30 {currentLanguage === 'fr' ? 'avis' : 'تقييم'})</span>
             </div>
           </div>
 
@@ -120,23 +113,23 @@ const Footer = ({ currentLanguage }: FooterProps) => {
             </h3>
             <div className="space-y-4">
               <a
-                href="tel:+21612345678"
-                className="flex items-start space-x-3 text-sm opacity-80 hover:opacity-100 transition-opacity group"
+                href="tel:+21620405925"
+                className="flex items-start gap-3 text-sm opacity-80 hover:opacity-100 transition-opacity group"
               >
                 <Icon name="PhoneIcon" size={18} className="text-primary mt-0.5 group-hover:scale-110 transition-transform" />
-                <span>+216 94 273 313</span>
+                <span>+216 20405925</span>
               </a>
               <a
-                href="mailto:contact@animauxdabord.tn"
-                className="flex items-start space-x-3 text-sm opacity-80 hover:opacity-100 transition-opacity group"
+                href="mailto:contact@drmaroua.tn"
+                className="flex items-start gap-3 text-sm opacity-80 hover:opacity-100 transition-opacity group"
               >
                 <Icon name="EnvelopeIcon" size={18} className="text-primary mt-0.5 group-hover:scale-110 transition-transform" />
-                <span>contact@animauxdabord.tn</span>
+                <span>contact@drmaroua.tn</span>
               </a>
-              <div className="flex items-start space-x-3 text-sm opacity-80">
+              <div className="flex items-start gap-3 text-sm opacity-80">
                 <Icon name="MapPinIcon" size={18} className="text-primary mt-0.5" />
                 <span>
-                  {currentLanguage === 'fr' ?'Rue de la Santé, Manouba 2010, Tunisie' :'شارع الصحة، منوبة 2010، تونس'}
+                  {currentLanguage === 'fr' ?'39, Avenue de l’indépendance Essaïdia, Le Bardo, Tunis' :'39 شارع الاستقلال السعيدة، باردو، تونس'}
                 </span>
               </div>
             </div>
@@ -146,15 +139,18 @@ const Footer = ({ currentLanguage }: FooterProps) => {
               <h4 className="font-heading font-semibold text-sm mb-3">
                 {currentLanguage === 'fr' ? 'Suivez-nous' : 'تابعنا'}
               </h4>
-              <div className="flex items-center space-x-3">
+              <div className="flex items-center gap-3">
                 <a
-                  href="https://facebook.com"
+                  href="https://www.facebook.com/p/Cabinet-v%C3%A9t%C3%A9rinaire-Dr-maroua-oueslati-100086538187221/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-button bg-white/10 hover:bg-primary transition-all flex items-center justify-center group"
                   aria-label="Facebook"
                 >
-                  <Icon name="ShareIcon" size={18} className="group-hover:scale-110 transition-transform" />
+                 <FaFacebookF
+                  size={18}
+                  className="group-hover:scale-110 transition-transform"
+                />
                 </a>
                 <a
                   href="https://instagram.com"
@@ -163,7 +159,7 @@ const Footer = ({ currentLanguage }: FooterProps) => {
                   className="w-10 h-10 rounded-button bg-white/10 hover:bg-accent transition-all flex items-center justify-center group"
                   aria-label="Instagram"
                 >
-                  <Icon name="CameraIcon" size={18} className="group-hover:scale-110 transition-transform" />
+                  <FaInstagram  size={18} className="group-hover:scale-110 transition-transform" />
                 </a>
                 <a
                   href="https://wa.me/21694273313"
@@ -172,7 +168,7 @@ const Footer = ({ currentLanguage }: FooterProps) => {
                   className="w-10 h-10 rounded-button bg-white/10 hover:bg-whatsapp transition-all flex items-center justify-center group"
                   aria-label="WhatsApp"
                 >
-                  <Icon name="ChatBubbleLeftRightIcon" size={18} className="group-hover:scale-110 transition-transform" />
+                  <FaWhatsapp size={18} className="group-hover:scale-110 transition-transform" />
                 </a>
               </div>
             </div>
@@ -185,7 +181,7 @@ const Footer = ({ currentLanguage }: FooterProps) => {
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
             <p className="text-sm opacity-80 text-center md:text-left">
-              &copy; {currentYear} ANIMAUX D&apos;ABORD. {currentLanguage === 'fr' ? 'Tous droits réservés.' : 'جميع الحقوق محفوظة.'}
+              &copy; {currentYear} Cabinet Dr.Maroua Ousleti. {currentLanguage === 'fr' ? 'Tous droits réservés.' : 'جميع الحقوق محفوظة.'}
             </p>
             <div className="flex items-center space-x-6 text-sm">
               <Link href="/privacy" className="opacity-80 hover:opacity-100 transition-opacity">

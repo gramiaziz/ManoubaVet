@@ -18,35 +18,28 @@ export default function LocationInfoCard({ currentLanguage }: LocationInfoCardPr
       icon: "MapPinIcon",
       title: "Adresse",
       titleAr: "العنوان",
-      content: "Avenue Habib Bourguiba, Manouba 2010, Tunisie",
-      contentAr: "شارع الحبيب بورقيبة، منوبة 2010، تونس"
+      content: "39, Avenue de l’indépendance Essaïdia (en face de la maison des jeunes Khaznadar), Le Bardo, Tunis",
+      contentAr: "39 شارع الاستقلال السعيدة (قبالة دار الشباب خزندر)، باردو، تونس"
     },
     {
-      icon: "TruckIcon",
-      title: "Parking",
-      titleAr: "موقف السيارات",
-      content: "Parking gratuit disponible devant la clinique",
-      contentAr: "موقف مجاني متاح أمام العيادة"
+      icon: "EnvelopeIcon",
+      title: "Email",
+      titleAr: "البريد الإلكتروني",
+      content: "contact@drmaroua.tn",
+      contentAr: "contact@drmaroua.tn"
     },
     {
-      icon: "UserGroupIcon",
-      title: "Accessibilité",
-      titleAr: "إمكانية الوصول",
-      content: "Accès PMR, ascenseur disponible",
-      contentAr: "وصول لذوي الاحتياجات الخاصة، مصعد متاح"
-    },
-    {
-      icon: "BusIcon",
-      title: "Transport Public",
-      titleAr: "النقل العام",
-      content: "Arrêt de bus ligne 12 et 45 à 100m",
-      contentAr: "محطة حافلات الخط 12 و 45 على بعد 100 متر"
+      icon: "PhoneIcon",
+      title: "Télephone",
+      titleAr: "الهاتف",
+      content: "+21620405925",
+      contentAr: "+21620405925"
     }
   ];
 
   return (
     <div className="bg-card rounded-card p-6 shadow-card">
-      <div className="flex items-center space-x-3 mb-6">
+      <div className="flex items-center gap-3 mb-6">
         <div className="w-12 h-12 bg-secondary rounded-button flex items-center justify-center">
           <Icon name="BuildingOffice2Icon" size={24} className="text-white" />
         </div>
@@ -75,7 +68,7 @@ export default function LocationInfoCard({ currentLanguage }: LocationInfoCardPr
 
       <div className="mt-6 pt-6 border-t border-border">
         <a
-          href="https://www.google.com/maps/place/ANIMAUX+D'ABORD+Cabinet+V%C3%A9t%C3%A9rinaire+Manouba+%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%D8%A9+%D8%A8%D9%85%D9%86%D9%88%D8%A8%D8%A9%E2%80%AD/@36.8054382,10.1031233,17z/data=!3m1!4b1!4m6!3m5!1s0x12fd330007604f6b:0xe07d665a602886a8!8m2!3d36.8054382!4d10.1056982!16s%2Fg%2F11m75dxc9s?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+          href="https://www.google.com/maps/place/Cabinet+v%C3%A9t%C3%A9rinaire+Dr.Maroua+Oueslati/@36.8054328,10.0876735,14z/data=!4m10!1m2!2m1!1zdsOpdMOpcmluYWlyZQ!3m6!1s0x12fd331073655353:0x19b71f96bdcb33f6!8m2!3d36.8053171!4d10.1274199!15sCg12w6l0w6lyaW5haXJlkgEMdmV0ZXJpbmFyaWFu4AEA!16s%2Fg%2F11s9j_stf4?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoASAFQAw%3D%3D"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center space-x-2 w-full px-6 py-3 gradient-primary text-white font-heading font-semibold rounded-button hover:gradient-primary-hover transition-all shadow-interactive"

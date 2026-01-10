@@ -9,15 +9,15 @@
 @layer base {
   :root {
     /* Primary Brand Colors */
-    --color-primary: #FF6B35; /* orange-600 - Core brand warmth */
+    --color-primary: #0B5E8C; /* Deep logo blue - Core brand trust */
     --color-primary-foreground: #FFFFFF; /* white */
     
     /* Secondary Brand Colors */
-    --color-secondary: #F7931E; /* orange-500 - Gradient partner */
+    --color-secondary: #2D8B5F; /* Logo green - Support/highlights */
     --color-secondary-foreground: #FFFFFF; /* white */
     
     /* Accent Colors */
-    --color-accent: #FF69B4; /* pink-500 - Trust moments */
+    --color-accent: #4FB3D9; /* Lighter teal - Fits logo palette */
     --color-accent-foreground: #FFFFFF; /* white */
     
     /* Background Colors */
@@ -25,36 +25,36 @@
     --color-foreground: #1A1A1A; /* gray-900 - Primary text */
     
     /* Surface Colors */
-    --color-card: #F8F9FA; /* gray-50 - Subtle card depth */
+    --color-card: #F7F9FB; /* Light blue-gray - Subtle medical depth */
     --color-card-foreground: #1A1A1A; /* gray-900 */
     
     --color-popover: #FFFFFF; /* white */
     --color-popover-foreground: #1A1A1A; /* gray-900 */
     
     /* Muted Colors */
-    --color-muted: #F8F9FA; /* gray-50 */
-    --color-muted-foreground: #6C757D; /* gray-600 - Secondary text */
+    --color-muted: #F0F4F7; /* Light gray-blue */
+    --color-muted-foreground: #5A6C7D; /* Blue-gray - Secondary text */
     
     /* Border & Input */
-    --color-border: #E9ECEF; /* gray-200 */
-    --color-input: #E9ECEF; /* gray-200 */
-    --color-ring: #FF6B35; /* orange-600 */
+    --color-border: #D9E4EC; /* Light blue-gray */
+    --color-input: #D9E4EC; /* Light blue-gray */
+    --color-ring: #0B5E8C; /* Deep logo blue */
     
     /* Semantic Colors */
-    --color-success: #28A745; /* green-600 */
+    --color-success: #2D8B5F; /* Logo green - Success states */
     --color-success-foreground: #FFFFFF; /* white */
     
-    --color-warning: #FFC107; /* yellow-500 */
+    --color-warning: #F59E0B; /* Amber - Medical alert */
     --color-warning-foreground: #1A1A1A; /* gray-900 */
     
-    --color-error: #DC3545; /* red-600 */
+    --color-error: #DC2626; /* Red - Emergency */
     --color-error-foreground: #FFFFFF; /* white */
     
-    --color-destructive: #DC3545; /* red-600 */
+    --color-destructive: #DC2626; /* Red - Emergency */
     --color-destructive-foreground: #FFFFFF; /* white */
     
     /* Additional Brand Colors */
-    --color-trust: #2C3E50; /* blue-gray-800 - Medical authority */
+    --color-trust: #0B5E8C; /* Deep logo blue - Medical authority */
     --color-trust-foreground: #FFFFFF; /* white */
     
     --color-whatsapp: #25D366; /* whatsapp-green */
@@ -73,8 +73,8 @@
     
     /* Shadows */
     --shadow-card: 0 4px 6px rgba(0, 0, 0, 0.1);
-    --shadow-interactive: 0 8px 24px rgba(255, 107, 53, 0.12);
-    --shadow-emergency: 0 8px 16px rgba(255, 107, 53, 0.2);
+    --shadow-interactive: 0 8px 24px rgba(11, 94, 140, 0.15);
+    --shadow-emergency: 0 8px 16px rgba(220, 38, 38, 0.2);
     --shadow-subtle: 0 2px 4px rgba(0, 0, 0, 0.05);
   }
 }
@@ -100,11 +100,11 @@
   }
   
   .gradient-primary {
-    background: linear-gradient(135deg, #FF6B35 0%, #F7931E 50%, #FF69B4 100%);
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 50%, var(--color-accent) 100%);
   }
   
   .gradient-primary-hover {
-    background: linear-gradient(135deg, #F7931E 0%, #FF6B35 50%, #FF69B4 100%);
+    background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-primary) 50%, var(--color-accent) 100%);
   }
   
   .shadow-card {
@@ -129,10 +129,10 @@
   
   @keyframes pulse-emergency {
     0%, 100% {
-      box-shadow: 0 0 0 0 rgba(255, 107, 53, 0.7);
+      box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7);
     }
     50% {
-      box-shadow: 0 0 0 20px rgba(255, 107, 53, 0);
+      box-shadow: 0 0 0 20px rgba(220, 38, 38, 0);
     }
   }
   

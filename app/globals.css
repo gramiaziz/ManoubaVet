@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+/* Optional but useful */
+.rtl {
+  direction: rtl;
+}
+
+.ltr {
+  direction: ltr;
+}
+
+/* For things that must stay LTR in Arabic (phone, email, addresses, map text) */
+.rtl .ltr-text {
+  direction: ltr;
+  unicode-bidi: plaintext;
+}

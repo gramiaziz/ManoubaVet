@@ -6,13 +6,13 @@ interface LocationSectionProps {
 
 const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
   const clinicInfo = {
-    address: 'Rue de la Santé, Manouba 2010, Tunisie',
-    addressAr: 'شارع الصحة، منوبة 2010، تونس',
-    phone: '+216 94 273 313',
-    email: 'contact@animauxdabord.tn',
+    address: '39, Avenue de l’indépendance Essaïdia (en face de la maison des jeunes Khaznadar), Le Bardo, Tunis',
+    addressAr: '39 شارع الاستقلال السعيدة (قبالة دار الشباب خزندر)، باردو، تونس',
+    phone: '+21620405925',
+    email: 'contact@drmaroua.tn',
     hours: {
-      weekdays: '08:00 - 18:00',
-      saturday: '09:00 - 14:00',
+      weekdays: '09:00 - 19:00',
+      saturday: '09:00 - 13:00',
       emergency: '24/7'
     }
   };
@@ -39,7 +39,7 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
       titleFr: 'Adresse',
       titleAr: 'العنوان',
       value: currentLanguage === 'fr' ? clinicInfo.address : clinicInfo.addressAr,
-      href: 'https://maps.google.com/?q=36.8065,10.0965',
+      href: 'https://maps.app.goo.gl/Asnmc2gBH4ViYrHRA',
       color: 'text-success'
     }
   ];
@@ -78,7 +78,7 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
             </span>
           </div>
           <h2 className="font-heading font-bold text-3xl lg:text-4xl text-foreground mb-4">
-            {currentLanguage === 'fr' ?'Visitez Notre Clinique à Manouba' :'قم بزيارة عيادتنا في منوبة'}
+            {currentLanguage === 'fr' ? 'Visitez Notre Clinique au Bardo' : 'قم بزيارة عيادتنا في باردو'}
           </h2>
           <p className="text-lg text-muted-foreground">
             {currentLanguage === 'fr' ?'Facilement accessible avec parking gratuit et accès pour personnes à mobilité réduite' :'سهل الوصول مع موقف سيارات مجاني ووصول لذوي الاحتياجات الخاصة'}
@@ -95,17 +95,18 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
                 loading="lazy"
                 title="ANIMAUX D'ABORD Veterinary Clinic Location"
                 referrerPolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps?q=36.8065,10.0965&z=14&output=embed"
+                src={`https://www.google.com/maps?q=36.8053171,10.1274199&z=16&output=embed`}
+
                 className="border-0"
               />
               <div className="absolute top-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-button p-4 shadow-card">
-                <div className="flex items-start space-x-3">
+                <div className="flex items-start gap-3">
                   <div className="w-10 h-10 rounded-button gradient-primary flex items-center justify-center flex-shrink-0">
                     <Icon name="MapPinIcon" size={20} className="text-white" variant="solid" />
                   </div>
                   <div className="flex-1">
                     <h3 className="font-heading font-bold text-foreground mb-1">
-                      ANIMAUX D&apos;ABORD
+                      Dr.Maroua Oueslati
                     </h3>
                     <p className="text-sm text-muted-foreground">
                       {currentLanguage === 'fr' ? clinicInfo.address : clinicInfo.addressAr}
@@ -160,7 +161,7 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
                         ? 'bg-error/10 border border-error/20' :'bg-muted'
                     }`}
                   >
-                    <div className="flex items-center space-x-3">
+                    <div className="flex items-center gap-3">
                       <Icon 
                         name={schedule.icon as any} 
                         size={20} 
@@ -191,7 +192,7 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
                 </span>
               </a>
               <a
-                href="https://wa.me/21612345678"
+                href="https://wa.me/21620405925"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center justify-center p-6 bg-whatsapp text-whatsapp-foreground rounded-button hover:bg-whatsapp/90 transition-all text-center"

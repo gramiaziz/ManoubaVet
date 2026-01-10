@@ -22,28 +22,28 @@ interface Service {
 }
 
 const ServicesGrid = ({ currentLanguage }: ServicesGridProps) => {
-  const services: Service[] = [
+const services: Service[] = [
   {
     id: 'consultation',
     icon: 'HeartIcon',
-    titleFr: 'Consultation Générale',
-    titleAr: 'استشارة عامة',
-    descriptionFr: 'Examen complet de santé, diagnostic et conseils personnalisés pour votre animal',
-    descriptionAr: 'فحص صحي شامل وتشخيص ونصائح شخصية لحيوانك',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1a2c0f7ba-1767451838497.png",
-    imageAlt: 'Veterinarian in white coat examining brown dog with stethoscope on examination table in bright clinic',
+    titleFr: 'Consultation',
+    titleAr: 'استشارة',
+    descriptionFr: 'Consultation vétérinaire, examen clinique et suivi de santé de votre animal.',
+    descriptionAr: 'استشارة بيطرية وفحص صحي شامل ومتابعة طبية للحيوان.',
+    image: "https://images.unsplash.com/photo-1551884170-09fb70a3a2ed",
+    imageAlt: 'Veterinarian performing a general consultation with a dog in clinic',
     color: 'from-primary to-secondary',
     featured: true
   },
   {
-    id: 'vaccination',
-    icon: 'ShieldCheckIcon',
-    titleFr: 'Vaccination',
-    titleAr: 'التطعيم',
-    descriptionFr: 'Programme de vaccination complet pour protéger votre compagnon des maladies',
-    descriptionAr: 'برنامج تطعيم شامل لحماية رفيقك من الأمراض',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1a2c0f7ba-1767451838497.png",
-    imageAlt: 'Veterinarian administering vaccine injection to small white dog held by owner in modern clinic',
+    id: 'medecine-interne',
+    icon: 'BeakerIcon',
+    titleFr: 'Médecine Interne',
+    titleAr: 'الطب الباطني',
+    descriptionFr: 'Diagnostic et traitement des maladies internes et chroniques.',
+    descriptionAr: 'تشخيص وعلاج الأمراض الداخلية والمزمنة.',
+    image: "https://images.unsplash.com/photo-1596272875729-ed2ff7d6d9c5",
+    imageAlt: 'Veterinary internal medicine examination using diagnostic tools',
     color: 'from-success to-primary'
   },
   {
@@ -51,69 +51,71 @@ const ServicesGrid = ({ currentLanguage }: ServicesGridProps) => {
     icon: 'ScissorsIcon',
     titleFr: 'Chirurgie',
     titleAr: 'الجراحة',
-    descriptionFr: 'Interventions chirurgicales avec équipement moderne et protocoles de sécurité stricts',
-    descriptionAr: 'عمليات جراحية بمعدات حديثة وبروتوكولات أمان صارمة',
+    descriptionFr: 'Interventions chirurgicales vétérinaires réalisées en toute sécurité.',
+    descriptionAr: 'عمليات جراحية بيطرية تُجرى وفق أعلى معايير السلامة.',
     image: "https://images.unsplash.com/photo-1664902276790-90624a60ff47",
-    imageAlt: 'Surgical team in blue scrubs performing veterinary surgery with modern equipment in sterile operating room',
+    imageAlt: 'Veterinary surgery in sterile operating room',
     color: 'from-accent to-error',
-    featured: true
+
   },
   {
-    id: 'osteopathie',
-    icon: 'HandRaisedIcon',
-    titleFr: 'Ostéopathie',
-    titleAr: 'العلاج اليدوي',
-    descriptionFr: 'Thérapie manuelle douce pour soulager les douleurs et améliorer la mobilité',
-    descriptionAr: 'علاج يدوي لطيف لتخفيف الألم وتحسين الحركة',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_126154799-1767039245619.png",
-    imageAlt: 'Veterinarian performing gentle manual therapy massage on golden retriever lying on treatment table',
+    id: 'anesthesie',
+    icon: 'MoonIcon',
+    titleFr: 'Anesthésie',
+    titleAr: 'التخدير',
+    descriptionFr: 'Protocoles anesthésiques adaptés et sécurisés pour chaque animal.',
+    descriptionAr: 'بروتوكولات تخدير آمنة ومناسبة لكل حيوان.',
+    image: "https://images.unsplash.com/photo-1733783489145-f3d3ee7a9ccf",
+    imageAlt: 'Veterinary anesthesia monitoring during surgery',
     color: 'from-warning to-secondary'
   },
   {
-    id: 'toilettage',
-    icon: 'SparklesIcon',
-    titleFr: 'Toilettage & Pension',
-    titleAr: 'العناية والإقامة',
-    descriptionFr: 'Services de toilettage professionnel et hébergement confortable pour votre animal',
-    descriptionAr: 'خدمات عناية احترافية وإقامة مريحة لحيوانك',
-    image: "https://images.unsplash.com/photo-1625277743460-43716b93507a",
-    imageAlt: 'Professional groomer bathing fluffy white poodle in modern grooming salon with warm lighting',
-    color: 'from-accent to-primary'
-  },
-  {
-    id: 'medicaments',
-    icon: 'BeakerIcon',
-    titleFr: 'Médicaments Vétérinaires',
-    titleAr: 'الأدوية البيطرية',
-    descriptionFr: 'Large gamme de médicaments et produits de santé pour animaux',
-    descriptionAr: 'مجموعة واسعة من الأدوية ومنتجات الصحة للحيوانات',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_18ff13136-1766477270261.png",
-    imageAlt: 'Organized shelves of veterinary medications and supplements in modern pharmacy section of clinic',
+    id: 'cardiologie',
+    icon: 'HeartPulseIcon',
+    titleFr: 'Cardiologie',
+    titleAr: 'أمراض القلب',
+    descriptionFr: 'Diagnostic et suivi des affections cardiaques chez l’animal.',
+    descriptionAr: 'تشخيص ومتابعة أمراض القلب لدى الحيوانات.',
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837",
+    imageAlt: 'Veterinary cardiology examination using ultrasound',
     color: 'from-primary to-accent'
   },
   {
-    id: 'alimentation',
-    icon: 'CakeIcon',
-    titleFr: 'Alimentation',
-    titleAr: 'التغذية',
-    descriptionFr: 'Conseils nutritionnels et aliments premium adaptés aux besoins de votre animal',
-    descriptionAr: 'نصائح غذائية وأطعمة متميزة تناسب احتياجات حيوانك',
-    image: "https://images.unsplash.com/photo-1598285385411-c5952310875e",
-    imageAlt: 'Display of premium pet food bags and nutritional supplements arranged on wooden shelves in store',
+    id: 'reproduction',
+    icon: 'UsersIcon',
+    titleFr: 'Reproduction',
+    titleAr: 'التكاثر',
+    descriptionFr: 'Suivi reproductif, fertilité et interventions de stérilisation.',
+    descriptionAr: 'متابعة التكاثر والخصوبة وعمليات التعقيم.',
+    image: "https://images.unsplash.com/photo-1518717758536-85ae29035b6d",
+    imageAlt: 'Veterinary reproductive consultation with small animals',
     color: 'from-secondary to-warning'
   },
   {
-    id: 'urgence',
+    id: 'petits-animaux',
+    icon: 'PawPrintIcon',
+    titleFr: 'Petits Animaux',
+    titleAr: 'حيوانات أليفة',
+    descriptionFr: 'Médecine et chirurgie des chiens et chats.',
+    descriptionAr: 'الطب والجراحة للكلاب والقطط.',
+    image: "https://images.unsplash.com/photo-1517849845537-4d257902454a",
+    imageAlt: 'Veterinarian caring for dogs and cats in clinic',
+    color: 'from-accent to-primary'
+  },
+  {
+    id: 'urgences',
     icon: 'ExclamationTriangleIcon',
     titleFr: 'Urgences 24/7',
     titleAr: 'طوارئ 24/7',
-    descriptionFr: 'Service d\'urgence disponible jour et nuit pour les cas critiques',
-    descriptionAr: 'خدمة طوارئ متاحة ليلاً ونهاراً للحالات الحرجة',
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1be344208-1766988302112.png",
-    imageAlt: 'Emergency veterinary team in action treating injured dog on examination table with urgent care equipment',
+    descriptionFr: 'Prise en charge rapide des urgences et soins intensifs.',
+    descriptionAr: 'التكفل السريع بحالات الطوارئ والعناية المركزة.',
+    image: "https://images.unsplash.com/photo-1629904853716-f0bc54eea481",
+    imageAlt: 'Veterinary emergency and intensive care treatment',
     color: 'from-error to-warning',
     featured: true
-  }];
+  },
+];
+
 
 
   return (
@@ -127,12 +129,18 @@ const ServicesGrid = ({ currentLanguage }: ServicesGridProps) => {
               {currentLanguage === 'fr' ? 'Nos Services' : 'خدماتنا'}
             </span>
           </div>
-          <h2 className="font-heading font-bold text-3xl lg:text-4xl text-foreground mb-4">
-            {currentLanguage === 'fr' ? 'Des Soins Complets pour Vos Compagnons' : 'رعاية شاملة لرفاقك'}
-          </h2>
-          <p className="text-lg text-muted-foreground">
-            {currentLanguage === 'fr' ? 'De la prévention aux urgences, nous offrons une gamme complète de services vétérinaires' : 'من الوقاية إلى الطوارئ، نقدم مجموعة كاملة من الخدمات البيطرية'}
-          </p>
+         <h2 className="font-heading font-bold text-3xl lg:text-4xl text-foreground mb-4">
+  {currentLanguage === 'fr'
+    ? 'Une prise en charge complète et spécialisée'
+    : 'رعاية بيطرية متكاملة ومتخصصة'}
+</h2>
+
+<p className="text-lg text-muted-foreground">
+  {currentLanguage === 'fr'
+    ? 'Des soins vétérinaires adaptés à chaque animal, de la consultation aux urgences.'
+    : 'رعاية بيطرية مخصصة لكل حيوان، من الاستشارة إلى الطوارئ.'}
+</p>
+
         </div>
 
         {/* Services Grid */}

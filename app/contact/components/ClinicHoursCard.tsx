@@ -14,15 +14,15 @@ interface HoursSchedule {
 
 export default function ClinicHoursCard({ currentLanguage }: ClinicHoursCardProps) {
   const schedule: HoursSchedule[] = [
-    { day: "Lundi - Vendredi", dayAr: "الاثنين - الجمعة", hours: "08:00 - 18:00", hoursAr: "08:00 - 18:00" },
-    { day: "Samedi", dayAr: "السبت", hours: "09:00 - 14:00", hoursAr: "09:00 - 14:00" },
+    { day: "Lundi - Vendredi", dayAr: "الاثنين - الجمعة", hours: "09:00 - 19:00", hoursAr: "09:00 - 19:00" },
+    { day: "Samedi", dayAr: "السبت", hours: "09:00 - 14:00", hoursAr: "09:00 - 13:00" },
     { day: "Dimanche", dayAr: "الأحد", hours: "Fermé", hoursAr: "مغلق" },
     { day: "Urgences", dayAr: "الطوارئ", hours: "24/7 Disponible", hoursAr: "متاح 24/7", isEmergency: true }
   ];
 
   return (
     <div className="bg-card rounded-card p-6 shadow-card">
-      <div className="flex items-center space-x-3 mb-6">
+      <div className="flex items-center gap-3 mb-6">
         <div className="w-12 h-12 bg-primary rounded-button flex items-center justify-center">
           <Icon name="ClockIcon" size={24} className="text-white" />
         </div>
