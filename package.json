@@ -6,10 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "postbuild": "node -e \"require('fs').writeFileSync('out/.nojekyll','')\"",
-    "deploy": "gh-pages -d out --dotfiles -f"
-  },
+    "lint": "eslint"
+    },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
     "next": "16.1.1",
