@@ -68,7 +68,7 @@ const ServicesInteractive = () => {
     id: 'consultation',
     titleFr: 'Consultation Générale',
     titleAr: 'استشارة عامة',
-    descriptionFr: 'Examen complet de santé avec diagnostic précis et plan de traitement personnalisé par Dr. Asma GNAOUI.',
+    descriptionFr: 'Examen complet de santé avec diagnostic précis et plan de traitement personnalisé par Dr. Maroua Ouesleti.',
     descriptionAr: 'فحص صحي شامل مع تشخيص دقيق وخطة علاج مخصصة من قبل د. أسماء القناوي.',
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1a2c0f7ba-1767451838497.png",
     alt: 'Female veterinarian examining orange tabby cat with stethoscope in bright modern clinic',

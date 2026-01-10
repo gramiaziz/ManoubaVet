@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const repo = "vetcabinet-website";
+const repo = "Cabinet_DrMaroua";
 const isProd = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {

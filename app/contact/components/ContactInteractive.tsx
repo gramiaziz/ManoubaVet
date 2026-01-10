@@ -67,7 +67,7 @@ export default function ContactInteractive() {
       descriptionAr: "أرسل لنا بريدًا إلكترونيًا، نرد خلال 24 ساعة",
       action: "Envoyer un email",
       actionAr: "إرسال بريد إلكتروني",
-      href: "mailto:contact@animauxdabord.tn",
+      href: "mailto:contact@drmaroua.tn",
       color: "bg-secondary"
     },
     {

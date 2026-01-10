@@ -93,7 +93,7 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
                 width="100%"
                 height="100%"
                 loading="lazy"
-                title="ANIMAUX D'ABORD Veterinary Clinic Location"
+                title="ANIMAUX D' Veterinary Clinic Location"
                 referrerPolicy="no-referrer-when-downgrade"
                 src={`https://www.google.com/maps?q=36.8053171,10.1274199&z=16&output=embed`}
 

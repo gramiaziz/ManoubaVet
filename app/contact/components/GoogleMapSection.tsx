@@ -18,7 +18,7 @@ export default function GoogleMapSection({ currentLanguage }: GoogleMapSectionPr
           width="100%"
           height="100%"
           loading="lazy"
-          title="Animaux D'Abord Veterinary Clinic Location"
+          title="Veterinary Clinic Location"
           referrerPolicy="no-referrer-when-downgrade"
           src="https://www.google.com/maps?q=36.8053171,10.1274199&z=16&output=embed"
           className="border-0"
