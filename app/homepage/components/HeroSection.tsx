@@ -19,7 +19,7 @@ const content = {
   fr: {
     headline: "La santé et le bien-être de votre animal, notre priorité",
     subheadline:
-      "Cabinet vétérinaire au Bardo, Tunis. Dr Maroua Oueslati met plus de 6 ans d’expertise au service des chiens, chats et nouveaux animaux de compagnie, avec des soins modernes, chirurgicaux et d’urgence.",
+      "Clinique vétérinaire à Manouba. Dr Nadia Khabthani met plus de 6 ans d’expertise au service des chiens, chats et nouveaux animaux de compagnie, avec des soins modernes, chirurgicaux et d’urgence.",
     ctaPrimary: "Prendre Rendez-vous",
     ctaSecondary: "Urgence & Soins Intensifs",
     ctaTertiary: "Nos Services",
@@ -30,7 +30,7 @@ const content = {
   ar: {
     headline: "صحة ورفاهية حيوانك هي أولويتنا",
     subheadline:
-      "عيادة بيطرية في باردو، تونس. تضع الدكتورة مروة الوسلاتي أكثر من 6 سنوات من الخبرة في خدمة صحة الحيوانات الأليفة، مع رعاية حديثة وجراحية وحالات طوارئ.",
+      "عيادة بيطرية في منوبة تونس. الدكتورة نادية خبثاني أكثر من 6 سنوات من الخبرة في خدمة صحة الحيوانات الأليفة، مع رعاية حديثة وجراحية وحالات طوارئ.",
     ctaPrimary: "حجز موعد",
     ctaSecondary: "الطوارئ والعناية المركزة",
     ctaTertiary: "خدماتنا",

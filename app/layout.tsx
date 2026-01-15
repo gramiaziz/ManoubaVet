@@ -9,8 +9,8 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Cabinet Dr Marwa Ouesleti',
-  description: 'Cabinet Dr Marwa Ouesleti - Vétérinaire à Tunis - Soins et consultations pour vos animaux de compagnie.',
+  title: 'Manouba Vet',
+  description: 'Manouba Vet - Vétérinaire à Manouba - Soins et consultations pour vos animaux de compagnie.',
   icons: {
     icon: [
       { url: '/favicon.ico', type: 'image/x-icon' }

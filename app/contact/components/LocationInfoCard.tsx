@@ -18,22 +18,22 @@ export default function LocationInfoCard({ currentLanguage }: LocationInfoCardPr
       icon: "MapPinIcon",
       title: "Adresse",
       titleAr: "العنوان",
-      content: "39, Avenue de l’indépendance Essaïdia (en face de la maison des jeunes Khaznadar), Le Bardo, Tunis",
-      contentAr: "39 شارع الاستقلال السعيدة (قبالة دار الشباب خزندر)، باردو، تونس"
+      content: "Impasse ennozha, Ibn Zaydoun, Manouba 2010",
+      contentAr: "شارع النزهة، ابن زيدون، منوبة2010"
     },
     {
       icon: "EnvelopeIcon",
       title: "Email",
       titleAr: "البريد الإلكتروني",
-      content: "contact@drmaroua.tn",
-      contentAr: "contact@drmaroua.tn"
+      content: "contact@manoubavet.tn",
+      contentAr: "contact@manoubavet.tn"
     },
     {
       icon: "PhoneIcon",
       title: "Télephone",
       titleAr: "الهاتف",
-      content: "+21620405925",
-      contentAr: "+21620405925"
+      content: "+21622004462",
+      contentAr: "+21622004462"
     }
   ];
 
@@ -68,7 +68,7 @@ export default function LocationInfoCard({ currentLanguage }: LocationInfoCardPr
 
       <div className="mt-6 pt-6 border-t border-border">
         <a
-          href="https://www.google.com/maps/place/Cabinet+v%C3%A9t%C3%A9rinaire+Dr.Maroua+Oueslati/@36.8054328,10.0876735,14z/data=!4m10!1m2!2m1!1zdsOpdMOpcmluYWlyZQ!3m6!1s0x12fd331073655353:0x19b71f96bdcb33f6!8m2!3d36.8053171!4d10.1274199!15sCg12w6l0w6lyaW5haXJlkgEMdmV0ZXJpbmFyaWFu4AEA!16s%2Fg%2F11s9j_stf4?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoASAFQAw%3D%3D"
+          href="https://www.google.com/maps/place/clinique+v%C3%A9t%C3%A9rinaire+Dr.Maroua+Oueslati/@36.8054328,10.0876735,14z/data=!4m10!1m2!2m1!1zdsOpdMOpcmluYWlyZQ!3m6!1s0x12fd331073655353:0x19b71f96bdcb33f6!8m2!3d36.8053171!4d10.1274199!15sCg12w6l0w6lyaW5haXJlkgEMdmV0ZXJpbmFyaWFu4AEA!16s%2Fg%2F11s9j_stf4?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoASAFQAw%3D%3D"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-center space-x-2 w-full px-6 py-3 gradient-primary text-white font-heading font-semibold rounded-button hover:gradient-primary-hover transition-all shadow-interactive"

@@ -33,50 +33,81 @@ const TestimonialCarousel = ({ currentLanguage }: TestimonialCarouselProps) => {
   const testimonials: Testimonial[] = [
   {
     id: 1,
-    name: 'Najla Bouzidi',
-    petName: '',
-    petType: '',
+    name: 'Noura Grab',
+    petName: 'Louna',
+    petType: 'Chienne',
     rating: 5,
     textFr:
-      "Dr Maroua est très compétente 🩺, elle adore les animaux 🐾 et elle est extrêmement aimable 😊. Elle sait vraiment quoi faire et inspire une grande confiance ⭐.",
+      "Un immense merci à la Docteure Nadia 🩺💖 qui a sauvé ma chienne Louna 🐶, atteinte d’un pyomètre. Malgré les risques liés à l’anesthésie et à son âge avancé, elle a fait preuve d’un professionnalisme, d’un courage et d’un dévouement remarquables ⭐🙏.",
     textAr:
-      "الدكتورة مروة كفؤة جداً 🩺، تحب الحيوانات 🐾 وودودة للغاية 😊. تعرف تماماً ما يجب فعله وتبعث على الثقة ⭐.",
-    image: "https://images.unsplash.com/photo-1558944351-cd5c6c6b7caa",
-    imageAlt: 'Happy dog looking at veterinarian with trust',
-    service: 'Consultation',
-    date: '2025-09-01'
+      "أتقدم بجزيل الشكر للدكتورة نادية 🩺💖 التي أنقذت كلبتي لونا 🐶 رغم خطورة العملية بسبب سنها. احترافية عالية وتفانٍ كبير ⭐🙏.",
+    image: "https://images.unsplash.com/photo-1517849845537-4d257902454a",
+    imageAlt: 'Dog recovering after veterinary surgery',
+    service: 'Chirurgie vétérinaire',
+    date: '2025-10-01'
   },
   {
     id: 2,
-    name: 'Hammemi Saphee',
-    petName: '',
-    petType: '',
+    name: 'Naima Zguimi',
+    petName: 'Chatons',
+    petType: 'Chats',
     rating: 5,
     textFr:
-      "Une vétérinaire très gentille 💖 et extrêmement professionnelle 🩺. Je la recommande vivement 👍. Une vraie vétérinaire humaine, modeste et attentionnée 🐶🐱.",
+      "Merci pour votre générosité 💖, votre grand cœur ❤️ et pour avoir soigné et sauvé tous les chatons abandonnés 🐱🐾 que je vous ai amenés. Une vraie vétérinaire humaine ⭐.",
     textAr:
-      "طبيبة بيطرية لطيفة جداً 💖 ومحترفة للغاية 🩺. أنصح بها بشدة 👍، إنسانة متواضعة وتهتم بالحيوانات بصدق 🐶🐱.",
-    image: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b",
-    imageAlt: 'Veterinarian gently caring for a small dog',
-    service: 'Soins Vétérinaires',
-    date: '2024-01-01'
+      "شكراً على كرمك 💖 وقلبك الكبير ❤️ وعلى إنقاذ جميع القطط الصغيرة المتخلى عنها 🐱🐾. طبيبة إنسانية بامتياز ⭐.",
+    image: "https://images.unsplash.com/photo-1518791841217-8f162f1e1131",
+    imageAlt: 'Veterinarian caring for kittens',
+    service: 'Soins animaux abandonnés',
+    date: '2025-11-01'
   },
   {
     id: 3,
-    name: 'Dejj',
-    petName: '',
-    petType: '',
+    name: 'Emna Bentini',
+    petName: 'Chatte',
+    petType: 'Chat',
     rating: 5,
     textFr:
-      "Très sympathique 😊 et compétente 🩺. Je recommande vivement ⭐🐾 !",
+      "Excellente vétérinaire Dr Nadia ⭐🩺 ! Très professionnelle, douce avec les animaux 🐾 et toujours à l’écoute 😊. Ma chatte a été parfaitement prise en charge 🐱💖. Je recommande sans hésitation 👍.",
     textAr:
-      "طبيبة ودودة 😊 وكفؤة جداً 🩺. أنصح بها ⭐🐾!",
-    image: "https://images.unsplash.com/photo-1518717758536-85ae29035b6d",
-    imageAlt: 'Veterinarian smiling while examining a dog in clinic',
+      "طبيبة بيطرية ممتازة د. نادية ⭐🩺، محترفة جداً ولطيفة مع الحيوانات 🐾. تم الاعتناء بقطتي بشكل رائع 🐱💖. أنصح بها بشدة 👍.",
+    image: "https://images.unsplash.com/photo-1598133894008-61f7fdb8cc3a",
+    imageAlt: 'Cat being examined by veterinarian',
     service: 'Consultation',
-    date: '2025-01-01'
+    date: '2026-01-08'
+  },
+  {
+    id: 4,
+    name: 'Omrani Souha',
+    petName: 'Chat',
+    petType: 'Chat',
+    rating: 5,
+    textFr:
+      "Un immense merci à Dr Nadia 🙏🐾 qui a sauvé mon chat 🐱 ! Son expertise 🩺, sa douceur 💖 et son dévouement ont fait toute la différence. Aujourd’hui, mon compagnon est en pleine forme ⭐😊.",
+    textAr:
+      "شكراً جزيلاً للدكتورة نادية 🙏🐾 التي أنقذت قطّي 🐱. خبرتها 🩺 ولطفها 💖 وتفانيها أحدثوا فرقاً كبيراً، وهو اليوم بصحة ممتازة ⭐😊.",
+    image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba",
+    imageAlt: 'Healthy cat after veterinary care',
+    service: 'Urgence vétérinaire',
+    date: '2026-01-10'
+  },
+  {
+    id: 5,
+    name: 'ISlem Nasri',
+    petName: 'Chat',
+    petType: 'Chat',
+    rating: 5,
+    textFr:
+      "Une vétérinaire exceptionnelle ⭐🩺 : compétente, attentionnée 💖 et d’une grande douceur avec les animaux 🐾. Un professionnalisme et une humanité remarquables 🙏. Je recommande vivement ce cabinet 🐶🐱.",
+    textAr:
+      "طبيبة بيطرية متميزة ⭐🩺: كفؤة، عطوفة 💖، ولطيفة جداً مع الحيوانات 🐾. احترافية وإنسانية عالية 🙏. أنصح بهذا العيادة بشدة 🐶🐱.",
+    image: "https://images.unsplash.com/photo-1543852786-1cf6624b9987",
+    imageAlt: 'Veterinary clinic caring environment',
+    service: 'Soins Vétérinaires',
+    date: '2025-11-15'
   }
-];
+]
+
 
 
 

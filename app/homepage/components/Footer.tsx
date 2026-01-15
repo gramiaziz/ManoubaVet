@@ -28,7 +28,7 @@ const Footer = ({ currentLanguage }: FooterProps) => {
   const socialLinks = [
     { icon: 'facebook', href: 'https://facebook.com', label: 'Facebook' },
     { icon: 'instagram', href: 'https://instagram.com', label: 'Instagram' },
-    { icon: 'whatsapp', href: 'https://wa.me/21612345678', label: 'WhatsApp' }
+    { icon: 'whatsapp', href: 'https://wa.me/21622004462', label: 'WhatsApp' }
   ];
 
   return (
@@ -39,30 +39,31 @@ const Footer = ({ currentLanguage }: FooterProps) => {
           {/* Brand Column */}
           <div className="space-y-6">
             <div className="flex items-center gap-3">
-              <div className="relative w-12 h-12">
-                <AppImage
-                src="/images/logo.png"
-                alt="logovet"
-                className="w-full h-[50px] lg:h-[60px] object-cover"
-              />
-              </div>
+                    <div className="relative w-[48px] h-[48px] lg:w-[56px] lg:h-[56px] flex items-center justify-center">
+  <AppImage
+    src="/images/footerlogo.png"
+    alt="Logo vétérinaire Dr Nadia Khabthani"
+    className="w-full h-full object-contain"
+    priority
+  />
+</div>
               <div className="flex flex-col">
                 <span className="font-heading font-bold text-lg leading-tight">
-                  Dr.Maroua Oueslati
+                  Manouba Vet
                 </span>
                 <span className="text-xs opacity-80">
-                  {currentLanguage === 'fr' ? 'Cabinet Vétérinaire' : 'عيادة بيطرية'}
+                  {currentLanguage === 'fr' ? 'Clinique Vétérinaire' : 'عيادة بيطرية'}
                 </span>
               </div>
             </div>
             <p className="text-sm opacity-80 leading-relaxed">
-              {currentLanguage === 'fr' ?'Votre partenaire de confiance pour la santé et le bien-être de vos animaux à bardo.' :'شريكك الموثوق لصحة ورفاهية حيواناتك في باردو.'}
+              {currentLanguage === 'fr' ?'Votre partenaire de confiance pour la santé et le bien-être de vos animaux à manouba.' :'شريكك الموثوق لصحة ورفاهية حيواناتك في منوبة.'}
             </p>
             <div className="flex items-center space-x-1">
               {[1, 2, 3, 4, 5].map((star) => (
                 <Icon key={star} name="StarIcon" size={16} className="text-gold" variant="solid" />
               ))}
-              <span className="text-sm font-semibold ml-2">4.9 (30 {currentLanguage === 'fr' ? 'avis' : 'تقييم'})</span>
+              <span className="text-sm font-semibold ml-2">5.0 (76 {currentLanguage === 'fr' ? 'avis' : 'تقييم'})</span>
             </div>
           </div>
 
@@ -113,23 +114,23 @@ const Footer = ({ currentLanguage }: FooterProps) => {
             </h3>
             <div className="space-y-4">
               <a
-                href="tel:+21620405925"
+                href="tel:+21622004462"
                 className="flex items-start gap-3 text-sm opacity-80 hover:opacity-100 transition-opacity group"
               >
-                <Icon name="PhoneIcon" size={18} className="text-primary mt-0.5 group-hover:scale-110 transition-transform" />
-                <span>+216 20405925</span>
+                <Icon name="PhoneIcon" size={18} className="text-primary-foreground mt-0.5 group-hover:scale-110 transition-transform" />
+                <span>+216 22004462</span>
               </a>
               <a
-                href="mailto:contact@drmaroua.tn"
+                href="mailto:contact@manoubavet.tn"
                 className="flex items-start gap-3 text-sm opacity-80 hover:opacity-100 transition-opacity group"
               >
-                <Icon name="EnvelopeIcon" size={18} className="text-primary mt-0.5 group-hover:scale-110 transition-transform" />
-                <span>contact@drmaroua.tn</span>
+                <Icon name="EnvelopeIcon" size={18} className="text-primary-foreground mt-0.5 group-hover:scale-110 transition-transform" />
+                <span>contact@manoubavet.tn</span>
               </a>
               <div className="flex items-start gap-3 text-sm opacity-80">
-                <Icon name="MapPinIcon" size={18} className="text-primary mt-0.5" />
+                <Icon name="MapPinIcon" size={18} className="text-primary-foreground mt-0.5" />
                 <span>
-                  {currentLanguage === 'fr' ?'39, Avenue de l’indépendance Essaïdia, Le Bardo, Tunis' :'39 شارع الاستقلال السعيدة، باردو، تونس'}
+                  {currentLanguage === 'fr' ?'Impasse ennozha, Ibn Zaydoun, Manouba 2010' :'شارع النزهة، ابن زيدون، منوبة 2010'}
                 </span>
               </div>
             </div>
@@ -141,7 +142,7 @@ const Footer = ({ currentLanguage }: FooterProps) => {
               </h4>
               <div className="flex items-center gap-3">
                 <a
-                  href="https://www.facebook.com/p/Cabinet-v%C3%A9t%C3%A9rinaire-Dr-maroua-oueslati-100086538187221/"
+                  href="https://www.facebook.com/manoubavet/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-button bg-white/10 hover:bg-primary transition-all flex items-center justify-center group"
@@ -153,7 +154,7 @@ const Footer = ({ currentLanguage }: FooterProps) => {
                 />
                 </a>
                 <a
-                  href="https://instagram.com"
+                  href="https://www.instagram.com/manoubavet/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-button bg-white/10 hover:bg-accent transition-all flex items-center justify-center group"
@@ -162,7 +163,7 @@ const Footer = ({ currentLanguage }: FooterProps) => {
                   <FaInstagram  size={18} className="group-hover:scale-110 transition-transform" />
                 </a>
                 <a
-                  href="https://wa.me/21694273313"
+                  href="https://wa.me/21622004462"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-10 h-10 rounded-button bg-white/10 hover:bg-whatsapp transition-all flex items-center justify-center group"
@@ -181,7 +182,7 @@ const Footer = ({ currentLanguage }: FooterProps) => {
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
             <p className="text-sm opacity-80 text-center md:text-left">
-              &copy; {currentYear} Cabinet Dr.Maroua Ousleti. {currentLanguage === 'fr' ? 'Tous droits réservés.' : 'جميع الحقوق محفوظة.'}
+              &copy; {currentYear} Manouba Vet. {currentLanguage === 'fr' ? 'Tous droits réservés.' : 'جميع الحقوق محفوظة.'}
             </p>
             <div className="flex items-center space-x-6 text-sm">
               <Link href="/privacy" className="opacity-80 hover:opacity-100 transition-opacity">

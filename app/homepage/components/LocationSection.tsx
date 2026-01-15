@@ -6,10 +6,10 @@ interface LocationSectionProps {
 
 const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
   const clinicInfo = {
-    address: '39, Avenue de l’indépendance Essaïdia (en face de la maison des jeunes Khaznadar), Le Bardo, Tunis',
-    addressAr: '39 شارع الاستقلال السعيدة (قبالة دار الشباب خزندر)، باردو، تونس',
-    phone: '+21620405925',
-    email: 'contact@drmaroua.tn',
+    address: 'Impasse ennozha, Ibn Zaydoun, Manouba 2010',
+    addressAr: 'شارع النزهة، ابن زيدون، منوبة2010',
+    phone: '+21622004462',
+    email: 'contact@manoubavet.tn',
     hours: {
       weekdays: '09:00 - 19:00',
       saturday: '09:00 - 13:00',
@@ -78,7 +78,7 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
             </span>
           </div>
           <h2 className="font-heading font-bold text-3xl lg:text-4xl text-foreground mb-4">
-            {currentLanguage === 'fr' ? 'Visitez Notre Clinique au Bardo' : 'قم بزيارة عيادتنا في باردو'}
+            {currentLanguage === 'fr' ? 'Visitez Notre Clinique a Manouba' : 'قم بزيارة عيادتنا في منوبة '}
           </h2>
           <p className="text-lg text-muted-foreground">
             {currentLanguage === 'fr' ?'Facilement accessible avec parking gratuit et accès pour personnes à mobilité réduite' :'سهل الوصول مع موقف سيارات مجاني ووصول لذوي الاحتياجات الخاصة'}
@@ -95,7 +95,8 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
                 loading="lazy"
                 title="ANIMAUX D' Veterinary Clinic Location"
                 referrerPolicy="no-referrer-when-downgrade"
-                src={`https://www.google.com/maps?q=36.8053171,10.1274199&z=16&output=embed`}
+                src={`https://www.google.com/maps?q=Manouba+Vet+Cabinet+Vétérinaire+Manouba&z=16&output=embed`}
+
 
                 className="border-0"
               />
@@ -106,7 +107,7 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
                   </div>
                   <div className="flex-1">
                     <h3 className="font-heading font-bold text-foreground mb-1">
-                      Dr.Maroua Oueslati
+                      Dr.Nadia Khabthani
                     </h3>
                     <p className="text-sm text-muted-foreground">
                       {currentLanguage === 'fr' ? clinicInfo.address : clinicInfo.addressAr}
@@ -192,7 +193,7 @@ const LocationSection = ({ currentLanguage }: LocationSectionProps) => {
                 </span>
               </a>
               <a
-                href="https://wa.me/21620405925"
+                href="https://wa.me/21622004462"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex flex-col items-center justify-center p-6 bg-whatsapp text-whatsapp-foreground rounded-button hover:bg-whatsapp/90 transition-all text-center"

@@ -56,7 +56,7 @@ export default function ContactInteractive() {
       descriptionAr: "اتصل بنا لحجز موعد أو لأي استفسار",
       action: "Appeler maintenant",
       actionAr: "اتصل الآن",
-      href: "tel:+21620405925",
+      href: "tel:+21622004462",
       color: "bg-primary"
     },
     {
@@ -67,7 +67,7 @@ export default function ContactInteractive() {
       descriptionAr: "أرسل لنا بريدًا إلكترونيًا، نرد خلال 24 ساعة",
       action: "Envoyer un email",
       actionAr: "إرسال بريد إلكتروني",
-      href: "mailto:contact@drmaroua.tn",
+      href: "mailto:contact@manoubavet.tn",
       color: "bg-secondary"
     },
     {
@@ -78,7 +78,7 @@ export default function ContactInteractive() {
       descriptionAr: "اتصل بنا عبر واتساب للحصول على رد سريع",
       action: "Ouvrir WhatsApp",
       actionAr: "فتح واتساب",
-      href: "https://wa.me/21620405925",
+      href: "https://wa.me/21622004462",
       color: "bg-whatsapp"
     }
   ];

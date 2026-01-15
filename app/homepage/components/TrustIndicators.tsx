@@ -117,14 +117,14 @@ const TrustIndicators = ({ currentLanguage }: TrustIndicatorsProps) => {
             </div>
             <div className="flex flex-col sm:flex-row gap-3">
               <a
-                href="tel:+21694273313"
+                href="tel:+21622004462"
                 className="inline-flex items-center space-x-2 px-6 py-3 bg-error text-error-foreground font-heading font-semibold rounded-button hover:bg-error/90 transition-all shadow-emergency"
               >
                 <Icon name="PhoneIcon" size={20} />
                 <span>{currentLanguage === 'fr' ? 'Appeler' : 'اتصل'}</span>
               </a>
               <a
-                href="https://wa.me/21694273313"
+                href="https://wa.me/21622004462"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center space-x-2 px-6 py-3 bg-whatsapp text-whatsapp-foreground font-heading font-semibold rounded-button hover:bg-whatsapp/90 transition-all"

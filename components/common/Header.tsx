@@ -39,19 +39,21 @@ const Header = ({ className = '' }: HeaderProps) => {
         <div className="flex items-center justify-between h-20">
           {/* Logo Section */}
           <Link href="/homepage" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
-            <div className="relative w-12 h-12">
-              <AppImage
-                src="/images/logo.png"
-                alt="logovet"
-                className="w-full h-[50px] lg:h-[60px] object-cover"
-              />
-            </div>
+           <div className="relative w-[48px] h-[48px] lg:w-[56px] lg:h-[56px] flex items-center justify-center">
+  <AppImage
+    src="/images/logo.png"
+    alt="Logo vétérinaire Dr Nadia Khabthani"
+    className="w-full h-full object-contain"
+    priority
+  />
+</div>
+
             <div className="flex flex-col">
-              <span className="font-heading font-bold text-lg text-primary leading-tight">
-                Dr.Maroua Oueslati
+              <span className="font-heading font-bold text-lg text-secondary leading-tight">
+                Manouba Vet
               </span>
               <span className="text-xs text-muted-foreground font-medium">
-                Cabinet Vétérinaire
+                Clinique Vétérinaire
               </span>
             </div>
           </Link>
@@ -164,7 +166,32 @@ const Header = ({ className = '' }: HeaderProps) => {
         </div>
       )}
 
-
+      {/* Trust Badge Bar - Desktop Only */}
+      <div className="hidden lg:block bg-muted border-t border-border">
+        <div className="container mx-auto px-4 py-3">
+          <div className="flex items-center justify-center space-x-8 text-sm">
+            <div className="flex items-center space-x-2">
+              <Icon name="StarIcon" size={16} className="text-gold" variant="solid" />
+              <span className="font-medium text-foreground">5.0</span>
+              <span className="text-muted-foreground">
+                {currentLanguage === 'fr' ? '(76 avis)' : '(76 تقييم)'}
+              </span>
+            </div>
+            <div className="flex items-center space-x-2">
+              <Icon name="ClockIcon" size={16} className="text-primary" />
+              <span className="font-medium text-foreground">
+                {currentLanguage === 'fr' ? 'Urgences 24/7' : 'طوارئ 24/7'}
+              </span>
+            </div>
+            <div className="flex items-center space-x-2">
+              <Icon name="ShieldCheckIcon" size={16} className="text-success" />
+              <span className="font-medium text-foreground">
+                {currentLanguage === 'fr' ? 'Dr. Nadia khabthani - Vétérinaire Certifiée' : 'د. نادية خبثاني - طبيبة بيطرية معتمدة'}
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
     </header>
   );
 };

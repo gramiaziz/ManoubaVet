@@ -23,10 +23,10 @@ export default function EmergencyContactSection({ currentLanguage }: EmergencyCo
       icon: "PhoneIcon",
       title: "Urgence Téléphone",
       titleAr: "هاتف الطوارئ",
-      number: "+216 94 273 313",
+      number: "+216 22 004 462",
       description: "Disponible 24h/24, 7j/7",
       descriptionAr: "متاح على مدار الساعة طوال أيام الأسبوع",
-      href: "tel:+21620405925",
+      href: "tel:+21622004462",
       color: "bg-error"
     },
     {
@@ -34,10 +34,10 @@ export default function EmergencyContactSection({ currentLanguage }: EmergencyCo
       icon: "ChatBubbleLeftRightIcon",
       title: "WhatsApp Urgence",
       titleAr: "واتساب الطوارئ",
-      number: "+216 94 273 313",
+      number: "+216 22 004 462",
       description: "Réponse rapide garantie",
       descriptionAr: "استجابة سريعة مضمونة",
-      href: "https://wa.me/21620405925?text=Urgence%20vétérinaire",
+      href: "https://wa.me/21622004462?text=Urgence%20vétérinaire",
       color: "bg-whatsapp"
     }
   ];

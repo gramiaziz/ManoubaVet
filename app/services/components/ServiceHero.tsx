@@ -65,7 +65,7 @@ const ServiceHero = ({ currentLanguage }: ServiceHeroProps) => {
               {currentLanguage === 'fr' ? 'Prendre Rendez-vous' : 'حجز موعد'}
             </a>
             <a
-              href="tel:+21612345678"
+              href="tel:+21622004462"
               className="w-full sm:w-auto flex items-center justify-center space-x-2 px-8 py-4 bg-error text-error-foreground font-heading font-semibold rounded-button hover:bg-error/90 transition-all shadow-emergency"
             >
               <Icon name="PhoneIcon" size={20} />

@@ -10,7 +10,7 @@ export default function GoogleMapSection({ currentLanguage }: GoogleMapSectionPr
           {currentLanguage === 'fr' ? 'Notre Localisation' : 'موقعنا'}
         </h2>
         <p className="text-sm text-muted-foreground mt-2">
-          {currentLanguage === 'fr' ?'39, Avenue de l’indépendance Essaïdia (en face de la maison des jeunes Khaznadar), Le Bardo, Tunis' :'39 شارع الاستقلال السعيدة (قبالة دار الشباب خزندر)، باردو، تونس'}
+          {currentLanguage === 'fr' ?'Impasse ennozha, Ibn Zaydoun, Manouba 2010' :'شارع النزهة، ابن زيدون، منوبة 2010'}
         </p>
       </div>
       <div className="relative w-full h-96">
@@ -20,7 +20,7 @@ export default function GoogleMapSection({ currentLanguage }: GoogleMapSectionPr
           loading="lazy"
           title="Veterinary Clinic Location"
           referrerPolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=36.8053171,10.1274199&z=16&output=embed"
+          src="https://www.google.com/maps?q=36.8028527,10.10213&z=16&output=embed"
           className="border-0"
         />
       </div>
